@@ -1,0 +1,10 @@
+# Kaggle competition data (download from Kaggle, see README)
+train.csv
+train_bounding_boxes.csv
+test.csv
+sample_submission.csv
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
